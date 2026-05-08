@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Reserve Table</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+  <div class="logo">
+    <h1>Garden of Spice</h1>
+    <span>Bicolano Cuisine</span>
+  </div>
+
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="reserve.html"class="active">Reserve</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="feedback.html">Feedback</a></li>
+  </ul>
+
+</nav>
+
+
+
+<!-- RESERVE SECTION -->
+
+<section class="reserve-page">
+
+  <div class="reserve-box">
+
+    <h2>Reserve a Table</h2>
+
+    <form id="reserveForm">
+
+      <input
+      type="text"
+      placeholder="Full Name"
+      required>
+
+      <input
+      type="email"
+      placeholder="Email"
+      required>
+
+      <input
+      type="text"
+      placeholder="Phone Number"
+      required>
+
+      <div class="two-inputs">
+
+        <input type="date" required>
+
+        <input type="time" required>
+
+      </div>
+
+      <select required>
+
+        <option value="">
+          Select Guests
+        </option>
+
+        <option>1 Guest</option>
+        <option>2 Guests</option>
+        <option>3 Guests</option>
+        <option>4 Guests</option>
+        <option>5 Guests</option>
+        <option>6 Guests</option>
+        <option>7 Guests</option>
+        <option>8 Guests</option>
+
+      </select>
+
+      <textarea
+      rows="5"
+      placeholder="Special Requests"></textarea>
+
+      <button type="submit">
+        Reserve Now
+      </button>
+
+    </form>
+
+  </div>
+
+</section>
+
+
+
+<!-- POPUP -->
+
+<div class="popup" id="popup">
+
+  <div class="popup-box">
+
+    <h2> Reservation Successful!</h2>
+
+    <p>
+      Thank you for reserving at
+      Garden of Spice.
+    </p>
+
+    <button onclick="closePopup()">
+      OK
+    </button>
+
+  </div>
+
+</div>
+
+
+
+<script>
+
+const reserveForm =
+document.getElementById("reserveForm");
+
+const popup =
+document.getElementById("popup");
+
+const timeInput =
+document.querySelector('input[type="time"]');
+
+reserveForm.addEventListener("submit", function(event){
+
+  event.preventDefault();
+
+  const selectedTime =
+  timeInput.value;
+
+  const hour =
+  parseInt(selectedTime.split(":")[0]);
+
+  /* RESTAURANT HOURS
+     OPEN: 9 AM
+     CLOSE: 10 PM
+  */
+
+  if(hour < 9 || hour >= 22){
+
+    popup.style.display = "flex";
+
+    document.querySelector(".popup-box h2")
+    .innerHTML = "Restaurant Closed";
+
+    document.querySelector(".popup-box p")
+    .innerHTML =
+    "Sorry, we are closed at that time. Please select a reservation time between 9:00 AM and 10:00 PM.";
+
+    return;
+  }
+
+  /* SUCCESS */
+
+  popup.style.display = "flex";
+
+  document.querySelector(".popup-box h2")
+  .innerHTML = "Reservation Successful!";
+
+  document.querySelector(".popup-box p")
+  .innerHTML =
+  "Thank you for reserving at Garden of Spice.";
+
+  reserveForm.reset();
+
+});
+
+function closePopup(){
+
+  popup.style.display = "none";
+
+}
+
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | Garden of Spice</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+
+  <div class="logo">
+    <h1>Garden of Spice</h1>
+    <span>Bicolano Cuisine</span>
+  </div>
+
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="menu.html"class="active">Menu</a></li>
+    <li><a href="reserve.html">Reserve</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="feedback.html">Feedback</a></li>
+  </ul>
+
+</nav>
+
+<section class="menu-page">
+
+  <div class="section-title">
+    <h2>Our Menu</h2>
+  </div>
+
+  <!-- MENU TABS -->
+<div class="menu-tabs">
+
+  <button class="tab-btn active"
+    onclick="showMenu('main', this)">
+    Main Dishes
+  </button>
+
+  <button class="tab-btn"
+    onclick="showMenu('rice', this)">
+    Rice Meals
+  </button>
+
+  <button class="tab-btn"
+    onclick="showMenu('beverages', this)">
+    Beverages
+  </button>
+
+  <button class="tab-btn"
+    onclick="showMenu('desserts', this)">
+    Desserts
+  </button>
+
+</div>
+
+  <!-- =========================
+     MAIN DISHES
+========================= -->
+
+<div id="main" class="menu-content active">
+
+  <div class="menu-grid">
+
+    <div class="menu-card">
+      <img src="images/bicolexpress.png">
+      <h3>Bicol Express</h3>
+      <p>Spicy pork cooked in coconut milk and chili.</p>
+      <span>₱150</span>
+      <button onclick="addToCart('Bicol Express', 150)">Order</button>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/laing.png">
+      <h3>Laing</h3>
+      <p>Dried taro leaves simmered in coconut milk.</p>
+      <span>₱120</span>
+      <button onclick="addToCart('Laing', 120)">Order</button>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/grilledpork.png">
+      <h3>Grilled Pork</h3>
+      <p>Juicy grilled pork with signature sauce.</p>
+      <span>₱170</span>
+      <button onclick="addToCart('Grilled Pork', 170)">Order</button>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/pinangat.png">
+      <h3>Pinangat</h3>
+      <p>Traditional Bicol delicacy wrapped in leaves.</p>
+      <span>₱140</span>
+      <button onclick="addToCart('Pinangat', 140)">Order</button>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/inasal.png">
+      <h3>Chicken Inasal</h3>
+      <p>Grilled chicken marinated with spices.</p>
+      <span>₱180</span>
+      <button onclick="addToCart('Chicken Inasal', 180)">Order</button>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/kinunot.jpg">
+      <h3>Kinunot</h3>
+      <p>Shark meat cooked in coconut milk.</p>
+      <span>₱220</span>
+      <button onclick="addToCart('Kinunot', 220)">Order</button>
+    </div>
+
+  </div>
+</div>
+
+
+
+<!-- =========================
+     RICE MEALS
+========================= -->
+
+<div id="rice" class="menu-content">
+
+  <div class="menu-grid">
+
+    <div class="menu-card">
+      <img src="images/pork.jpg">
+      <h3>Pork Rice Meal</h3>
+      <p>Grilled pork served with steamed rice.</p>
+      <span>₱180</span>
+      <button onclick="addToCart('Pork Rice Meal', 180)">Order</button>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/chicken.jpg">
+      <h3>Chicken Rice Meal</h3>
+      <p>Crispy chicken with garlic rice.</p>
+      <span>₱170</span>
+      <button onclick="addToCart('Chicken Rice Meal', 170)">Order</button>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/beef.jpg">
+      <h3>Beef Tapa Meal</h3>
+      <p>Classic tapa served with egg and rice.</p>
+      <span>₱190</span>
+      <button onclick="addToCart('Beef Tapa Meal', 190)">Order</button>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/longganisa.png">
+      <h3>Longganisa Meal</h3>
+      <p>Sweet longganisa with fried rice.</p>
+      <span>₱160</span>
+      <button onclick="addToCart('Longganisa Meal', 160)">Order</button>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/fish.png">
+      <h3>Fried Fish Meal</h3>
+      <p>Crispy fish served with vegetables.</p>
+      <span>₱175</span>
+      <button onclick="addToCart('Fried Fish Meal', 175)">Order</button>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/bbq.png">
+      <h3>BBQ Rice Meal</h3>
+      <p>Smoky BBQ pork with java rice.</p>
+      <span>₱185</span>
+      <button onclick="addToCart('BBQ Rice Meal', 185)">Order</button>
+    </div>
+
+  </div>
+</div>
+
+
+
+<!-- =========================
+     BEVERAGES
+========================= -->
+
+<div id="beverages" class="menu-content">
+
+  <div class="menu-grid">
+
+    <div class="menu-card">
+      <img src="images/milktea.png">
+      <h3>Iced Coffee</h3>
+      <p>Fresh brewed iced coffee.</p>
+      <span>₱90</span>
+      <button onclick="addToCart('Iced Coffee', 90)">Order</button>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/coffee.png">
+      <h3>Milk Tea</h3>
+      <p>Sweet creamy milk tea with pearls.</p>
+      <span>₱120</span>
+      <button onclick="addToCart('Milk Tea', 120)">Order</button>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/lemon.png">
+      <h3>Fresh Lemon Juice</h3>
+      <p>Refreshing lemon drink with mint.</p>
+      <span>₱80</span>
+      <button onclick="addToCart('Fresh Lemon Juice', 80)">Order</button>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/shake.png">
+      <h3>Fruit Shake</h3>
+      <p>Fresh mango and banana shake.</p>
+      <span>₱110</span>
+      <button onclick="addToCart('Fruit Shake', 110)">Order</button>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/choco.png">
+      <h3>Hot Chocolate</h3>
+      <p>Rich and creamy hot chocolate drink.</p>
+      <span>₱95</span>
+      <button onclick="addToCart('Hot Chocolate', 95)">Order</button>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/softdrinks.png">
+      <h3>Soft Drinks</h3>
+      <p>Cold assorted soft drinks.</p>
+      <span>₱60</span>
+      <button onclick="addToCart('Soft Drinks', 60)">Order</button>
+    </div>
+
+  </div>
+</div>
+
+
+
+<!-- =========================
+     DESSERTS
+========================= -->
+
+<div id="desserts" class="menu-content">
+
+  <div class="menu-grid">
+
+    <div class="menu-card">
+      <img src="images/leche.jpg">
+      <h3>Leche Flan</h3>
+      <p>Sweet creamy caramel dessert.</p>
+      <span>₱80</span>
+      <button onclick="addToCart('Leche Flan', 80)">Order</button>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/halohalo.png">
+      <h3>Halo-Halo</h3>
+      <p>Classic Filipino shaved ice dessert.</p>
+      <span>₱120</span>
+      <button onclick="addToCart('Halo-Halo', 120)">Order</button>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/cake.png">
+      <h3>Chocolate Cake</h3>
+      <p>Moist chocolate cake with toppings.</p>
+      <span>₱140</span>
+      <button onclick="addToCart('Chocolate Cake', 140)">Order</button>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/spicy.png">
+      <h3>Spicy Ice Cream</h3>
+      <p>Vanilla ice cream with spicy syrup.</p>
+      <span>₱90</span>
+      <button onclick="addToCart('Spicy Ice Cream', 90)">Order</button>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/cheese cake.png">
+      <h3>Cheesecake</h3>
+      <p>Soft creamy cheesecake dessert.</p>
+      <span>₱150</span>
+      <button onclick="addToCart('Cheesecake', 150)">Order</button>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/tart.jpg">
+      <h3>Tart</h3>
+      <p>Creamy filling with crisp crust
+      <span>₱100</span>
+      <button onclick="addToCart('Tart', 100)">Order</button>
+    </div>
+
+  </div>
+</div>
+  
+
+</section>
+
+<!-- =========================
+     CART SIDEBAR
+========================= -->
+
+<div class="cart-icon" onclick="toggleCart()">
+  🛒 <span id="cart-count">0</span>
+</div>
+
+<div class="cart" id="cart">
+
+  <div class="cart-header">
+    <h2>Your Cart</h2>
+    <button onclick="toggleCart()">✖</button>
+  </div>
+
+  <div id="cart-items"></div>
+
+  <div class="cart-footer">
+    <h3>Total: ₱<span id="cart-total">0</span></h3>
+
+    <button onclick="printReceipt()" class="receipt-btn">
+      Print Receipt
+    </button>
+  </div>
+
+</div>
+
+<!-- POPUP MESSAGE -->
+
+<div id="cart-popup"></div>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>

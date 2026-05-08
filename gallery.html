@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Gallery</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+
+  <div class="logo">
+    <h1>Garden of Spice</h1>
+    <span>Bicolano Cuisine</span>
+  </div>
+
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="gallery.html"class="active">Gallery</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="reserve.html">Reserve</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="feedback.html">Feedback</a></li>
+  </ul>
+
+</nav>
+
+<section class="gallery-page">
+
+  <div class="section-title">
+    <h2>Gallery</h2>
+  </div>
+
+  <div class="gallery-grid">
+
+    <img src="images/place.jpg"
+    onclick="showGalleryPopup('Garden Dining', 'Relaxing nature-inspired restaurant ambiance.')">
+
+    <img src="images/place3.png"
+    onclick="showGalleryPopup('Outdoor Seating', 'Cozy dining with tropical vibes.')">
+
+    <img src="images/place2.avif"
+    onclick="showGalleryPopup('Restaurant View', 'Peaceful garden dining experience.')">
+
+    <img src="images/cheese cake.png"
+    onclick="showGalleryPopup('Cheesecake', 'Soft and creamy cheesecake dessert.')">
+
+    <img src="images/halohalo.png"
+    onclick="showGalleryPopup('Halo-Halo', 'Classic Filipino shaved ice dessert.')">
+
+    <img src="images/coffee.png"
+    onclick="showGalleryPopup('Milk Tea', 'Sweet creamy milk tea drink.')">
+
+    <img src="images/adobo.png"
+    onclick="showGalleryPopup('Adobo', 'Savory Filipino pork adobo dish.')">
+
+    <img src="images/Tuna.png"
+    onclick="showGalleryPopup('Spicy Tuna', 'Fresh tuna cooked with spices.')">
+
+    <img src="images/pasta.png"
+    onclick="showGalleryPopup('Creamy Pasta', 'Rich and flavorful pasta meal.')">
+
+  </div>
+
+</section>
+
+
+<!-- GALLERY POPUP -->
+
+<div class="popup" id="galleryPopup">
+
+  <div class="popup-box">
+
+    <h2 id="galleryTitle"></h2>
+
+    <p id="galleryDescription"></p>
+
+    <button onclick="closeGalleryPopup()">
+      Close
+    </button>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

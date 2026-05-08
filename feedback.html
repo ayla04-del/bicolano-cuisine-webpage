@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Feedback</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+  <div class="logo">
+    <h1>Garden of Spice</h1>
+    <span>Bicolano Cuisine</span>
+  </div>
+
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="reserve.html">Reserve</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="feedback.html"class="active">Feedback</a></li>
+  </ul>
+
+</nav>
+
+
+
+<!-- FEEDBACK PAGE -->
+
+<section class="feedback-page">
+
+  <div class="feedback-box">
+
+    <h2>Customer Feedback</h2>
+
+    <form id="feedbackForm">
+
+      <input
+      type="text"
+      placeholder="Your Name"
+      required>
+
+      <input
+      type="email"
+      placeholder="Email Address"
+      required>
+
+
+
+      <!-- STAR RATING -->
+
+      <div class="rating-box">
+
+        <label>Rate Our Restaurant</label>
+
+        <div class="stars">
+
+          <span onclick="rate(1)">⭐</span>
+          <span onclick="rate(2)">⭐</span>
+          <span onclick="rate(3)">⭐</span>
+          <span onclick="rate(4)">⭐</span>
+          <span onclick="rate(5)">⭐</span>
+
+        </div>
+
+        <input type="hidden" id="rating" required>
+
+      </div>
+
+
+
+      <textarea
+      rows="6"
+      placeholder="Write your feedback here"
+      required></textarea>
+
+      <button type="submit">
+        Submit Feedback
+      </button>
+
+    </form>
+
+  </div>
+
+</section>
+
+
+
+<!-- POPUP -->
+
+<div class="popup" id="popup">
+
+  <div class="popup-box">
+
+    <h2> Feedback Submitted!</h2>
+
+    <p>
+      Thank you for sharing your feedback
+      with Garden of Spice.
+    </p>
+
+    <button onclick="closePopup()">
+      OK
+    </button>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
